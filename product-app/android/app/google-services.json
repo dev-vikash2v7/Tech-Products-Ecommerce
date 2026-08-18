@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "689514508370",
+    "project_id": "tech-out-ca46d",
+    "storage_bucket": "tech-out-ca46d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:689514508370:android:8d9f8e67aa8185f998af8b",
+        "android_client_info": {
+          "package_name": "com.techout"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDM1SvlV1wMa6w4WITyLtvVGjd0Wya-ZlY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

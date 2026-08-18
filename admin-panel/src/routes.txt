@@ -1,0 +1,52 @@
+//  <ColorModeContext.Provider value={colorMode}>
+//       <ThemeProvider theme={theme}>
+//         <CssBaseline />
+//         <div className="app">
+//           {!isLoginPage && !isRegisterPage && <Sidebar />}
+//           <main className="content">
+//             {!isLoginPage && !isRegisterPage && <Topbar />}
+//             <Routes>
+//               <Route path="/" element={<Dashboard />} />
+//               <Route path="/admin-management" element={<AdminManagement />} />
+//               <Route path="/contact-us" element={<ContactUs />} />
+//               <Route path="/login" element={<Login />} />
+//               <Route path="/page404" element={<Page404 />} />
+//               <Route path="/page500" element={<Page500 />} />
+//               <Route
+//                 path="/product-management"
+//                 element={<ProductManagement />}
+//               />
+//               <Route path="/manage-categories" element={<ManageCategories />} />
+//               <Route path="/product-details/:id" element={<ProductDetails />} />
+//               <Route path="/refund-management" element={<RefundManagement />} />
+//               <Route path="/register" element={<Register />} />
+//               <Route path="/user-reports" element={<UserReports />} />
+//               <Route path="/product-reports" element={<ProductReports />} />
+//               <Route path="/refund-reports" element={<RefundReports />} />
+//               <Route path="/terms-conditions" element={<TermsCondition />} />
+//               <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+//               <Route path="/faq" element={<FAQ />} />
+//               <Route
+//                 path="/subadmin-management"
+//                 element={<SubAdminManagement />}
+//               />
+//               <Route
+//                 path="/create-subadmin-management"
+//                 element={<CreateSubAdmin />}
+//               />
+//               <Route
+//                 path="/edit-subadmin-management/:id"
+//                 element={<EditSubadmin />}
+//               />
+//               <Route
+//                 path="/transaction-management"
+//                 element={<TransactionManagement />}
+//               />
+//               <Route path="/user-management" element={<UserManagement />} />
+//               <Route path="/user-details/:id" element={<UserDetails />} />
+//             </Routes>
+//           </main>
+//         </div>
+//         ;
+//       </ThemeProvider>
+//     </ColorModeContext.Provider>

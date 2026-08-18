@@ -1,0 +1,20 @@
+// import  tabActionTypes  from "../actions/tabActions";
+import * as tabActionTypes from '../actions/tabAction';
+
+const initialState = {
+  selectedTab: '',
+};
+
+const tabReducer = (state = initialState, action: any) => {
+  switch (action.type) {
+    case tabActionTypes.SET_SELECTED_TAB:
+      return {
+        ...state,
+        selectedTab: action.payload.selectedTab,
+      };
+    default:
+      return state;
+  }
+};
+
+export default tabReducer;
